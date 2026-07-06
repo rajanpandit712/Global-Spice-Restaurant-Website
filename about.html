@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Our Story | Global Spice Restaurant</title>
+    <meta name="description" content="Discover the origins of Global Spice Restaurant. Learn about our culinary philosophy, master chefs, key milestones, and our mission to deliver premium luxury dining.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://img.icons8.com/color/48/restaurant.png">
+
+    <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader" role="status" aria-label="Loading page contents">
+        <div class="loader-spinner"></div>
+        <div class="loader-text">GLOBAL SPICE</div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" aria-hidden="true"></div>
+    <div class="custom-cursor-outline" aria-hidden="true"></div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Sticky Header Navigation -->
+    <header class="header-nav" role="banner">
+        <nav class="nav-container" aria-label="Main Navigation">
+            <div class="logo">
+                <a href="index.html" aria-label="Global Spice Restaurant Home">
+                    <i class="fa-solid fa-hotel text-gold" style="color: var(--primary-gold)"></i>
+                    Global<span>Spice</span>
+                </a>
+            </div>
+            
+            <ul class="nav-menu" role="menu">
+                <li role="none"><a href="index.html" class="nav-link" role="menuitem">Home</a></li>
+                <li role="none"><a href="about.html" class="nav-link active" role="menuitem">About</a></li>
+                <li role="none"><a href="menu.html" class="nav-link" role="menuitem">Menu</a></li>
+                <li role="none"><a href="gallery.html" class="nav-link" role="menuitem">Gallery</a></li>
+                <li role="none"><a href="contact.html" class="nav-link" role="menuitem">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#" id="fav-toggle-btn" class="social-icon" aria-label="View favorite items" style="position: relative;">
+                    <i class="fa-regular fa-heart"></i>
+                    <span id="fav-count-badge" style="position: absolute; top: -5px; right: -5px; background: var(--secondary-orange); color: white; border-radius: 50%; width: 18px; height: 18px; font-size: 0.7rem; display: none; justify-content: center; align-items: center; font-weight: bold;">0</span>
+                </a>
+                <a href="reservation.html" class="btn-premium btn-gold btn-ripple" aria-label="Book a table">Book Table</a>
+                <div class="burger-menu" aria-label="Toggle navigation menu" role="button" aria-expanded="false">
+                    <span class="burger-bar"></span>
+                    <span class="burger-bar"></span>
+                    <span class="burger-bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Favorites Floating Drawer -->
+    <aside id="fav-drawer" aria-labelledby="fav-drawer-title" aria-hidden="true" role="complementary">
+        <div class="fav-header">
+            <h3 id="fav-drawer-title">Saved Favorites</h3>
+            <i class="fa-solid fa-xmark fav-close" id="fav-close-btn" role="button" aria-label="Close favorites list"></i>
+        </div>
+        <div class="fav-items-container">
+            <!-- Rendered Dynamically in script.js -->
+        </div>
+        <div style="margin-top: auto; padding-top: 20px; border-top: 1px solid var(--border-glass)">
+            <a href="menu.html" class="btn-premium btn-gold" style="width: 100%; text-align: center;">View Full Menu</a>
+        </div>
+    </aside>
+
+    <main id="main-content" role="main">
+        <!-- Inner Page Banner -->
+        <section class="inner-banner" style="background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.95)), url('https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;">
+            <div class="container">
+                <h1 class="animate-slide-down">Our Culinary Heritage</h1>
+                <p class="animate-fade">THE ART OF GLOBAL FINE DINING</p>
+            </div>
+        </section>
+
+        <!-- Story Content Section -->
+        <section class="section-padding">
+            <div class="container">
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(450px, 1fr)); gap: 50px; align-items: center;">
+                    <!-- Story Image Wrapper -->
+                    <div class="reveal-left" style="position: relative;">
+                        <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=800&q=80" alt="Restaurant interior fine table setup" style="border-radius: 16px; border: 1px solid var(--border-gold); box-shadow: var(--glass-shadow);">
+                        <!-- Miniature floating card overlay -->
+                        <div class="glass-card" style="position: absolute; bottom: -20px; right: -20px; width: 220px; padding: 20px; border-color: var(--primary-gold);">
+                            <span style="font-size: 2.2rem; font-weight: 700; color: var(--primary-gold); font-family: var(--ff-heading); line-height: 1;">2011</span>
+                            <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 5px;">Established with a single mission to unite cuisines under one roof.</p>
+                        </div>
+                    </div>
+
+                    <!-- Story Text Info -->
+                    <div class="reveal-right">
+                        <span class="section-subtitle">Since 2011</span>
+                        <h2 style="font-family: var(--ff-heading); font-size: 2.5rem; margin-bottom: 25px;">A Passion for Gastronomic Luxury</h2>
+                        <p style="color: var(--text-muted); margin-bottom: 20px;">Founded over a decade ago by global food enthusiast Lord Albert Sterling, Global Spice Restaurant bridges local heritage techniques with state of the art culinary presentation. We believe dining is not merely an activity, but a theatrical performance that feeds all five senses.</p>
+                        <p style="color: var(--text-muted); margin-bottom: 30px;">Every month, our executive kitchen curates original recipes alongside 70+ traditional dishes, delivering flavors that represent over 15 native borders. From rich Kashmiri gravies to precise Japanese sashimi cutouts, our tables witness the culinary world unite.</p>
+                        
+                        <div style="display: flex; gap: 40px;">
+                            <div>
+                                <h4 style="font-family: var(--ff-heading); font-size: 1.2rem; color: var(--primary-gold); margin-bottom: 5px;">Our Mission</h4>
+                                <p style="font-size: 0.85rem; color: var(--text-muted);">To orchestrate unforgettable sensory moments through master craft gastronomy.</p>
+                            </div>
+                            <div>
+                                <h4 style="font-family: var(--ff-heading); font-size: 1.2rem; color: var(--primary-gold); margin-bottom: 5px;">Our Vision</h4>
+                                <p style="font-size: 0.85rem; color: var(--text-muted);">To continuously refine the limits of premium multi-cuisine fine dining worldwide.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Milestones Timeline Grid -->
+        <section class="section-padding" style="background: rgba(30, 41, 59, 0.2); border-top: 1px solid var(--border-glass);">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-subtitle">Milestones & History</span>
+                    <h2 class="section-title">Timeline of <span>Success</span></h2>
+                </div>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 30px; margin-top: 50px;">
+                    <!-- Year 1 -->
+                    <div class="glass-card reveal">
+                        <div style="font-size: 1.8rem; font-family: var(--ff-heading); color: var(--primary-gold); font-weight: 700; margin-bottom: 10px;">2011</div>
+                        <h4 style="margin-bottom: 10px;">The Humble Beginnings</h4>
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">Opened our first flagship glass-gold boutique room in London with only 20 signature cuisines.</p>
+                    </div>
+                    <!-- Year 2 -->
+                    <div class="glass-card reveal">
+                        <div style="font-size: 1.8rem; font-family: var(--ff-heading); color: var(--primary-gold); font-weight: 700; margin-bottom: 10px;">2016</div>
+                        <h4 style="margin-bottom: 10px;">First Michelin Star</h4>
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">Honored with our first Michelin Star award for visual excellence and menu complexity.</p>
+                    </div>
+                    <!-- Year 3 -->
+                    <div class="glass-card reveal">
+                        <div style="font-size: 1.8rem; font-family: var(--ff-heading); color: var(--primary-gold); font-weight: 700; margin-bottom: 10px;">2021</div>
+                        <h4 style="margin-bottom: 10px;">Expansion to NYC & Tokyo</h4>
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">Opened luxury boutique dining spaces in Tokyo Ginza district and New York Upper East Side.</p>
+                    </div>
+                    <!-- Year 4 -->
+                    <div class="glass-card reveal">
+                        <div style="font-size: 1.8rem; font-family: var(--ff-heading); color: var(--primary-gold); font-weight: 700; margin-bottom: 10px;">2026</div>
+                        <h4 style="margin-bottom: 10px;">70+ Dishes Initiative</h4>
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">Launched our fully interactive responsive menu database featuring 70+ authentic worldwide dishes.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Placeholder Section -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-subtitle">Behind the Scenes</span>
+                    <h2 class="section-title">Take a Look <span>Inside</span></h2>
+                </div>
+
+                <div class="reveal-scale" style="position: relative; max-width: 900px; margin: 50px auto 0; aspect-ratio: 1.8; border-radius: 16px; overflow: hidden; border: 1px solid var(--border-gold); box-shadow: var(--glass-shadow); background: url('https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;">
+                    <!-- Overlay Play Button -->
+                    <div style="position: absolute; top:0; left:0; width:100%; height:100%; background: rgba(15, 23, 42, 0.4); display: flex; justify-content: center; align-items: center;">
+                        <a href="#" aria-label="Play video showing restaurant interior and kitchens" style="width: 80px; height: 80px; border-radius: 50%; background: var(--gold-gradient); color: black; display: flex; justify-content: center; align-items: center; font-size: 2rem; box-shadow: 0 0 30px rgba(212, 175, 55, 0.6); animation: heartbeat 2s infinite;">
+                            <i class="fa-solid fa-play" style="margin-left: 5px;"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Meet Our Master Chefs -->
+        <section class="section-padding" style="background: rgba(30, 41, 59, 0.2); border-top: 1px solid var(--border-glass);">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-subtitle">Culinary Directors</span>
+                    <h2 class="section-title">Meet Our <span>Master Chefs</span></h2>
+                </div>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 50px;">
+                    <!-- Chef 1 -->
+                    <article class="glass-card hover-lift reveal" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+                        <div class="hover-zoom" style="aspect-ratio: 0.85;">
+                            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=400&q=80" alt="Executive Chef Chef Jean-Luc Sterling" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div style="padding: 25px; text-align: center;">
+                            <h3 style="font-family: var(--ff-heading); font-size: 1.3rem; margin-bottom: 5px;">Jean-Luc Sterling</h3>
+                            <span style="color: var(--primary-gold); font-size: 0.85rem; text-transform: uppercase; font-weight: 600; display: block; margin-bottom: 15px;">Executive Chef & Partner</span>
+                            <p style="color: var(--text-muted); font-size: 0.9rem;">With 22 years in premium French and Mediterranean kitchens, Chef Jean-Luc directs our daily seasoning standards.</p>
+                        </div>
+                    </article>
+
+                    <!-- Chef 2 -->
+                    <article class="glass-card hover-lift reveal" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+                        <div class="hover-zoom" style="aspect-ratio: 0.85;">
+                            <img src="https://images.unsplash.com/photo-1581299894007-aaa50297cf16?auto=format&fit=crop&w=400&q=80" alt="Sushi Master Chef Haruto Sato" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div style="padding: 25px; text-align: center;">
+                            <h3 style="font-family: var(--ff-heading); font-size: 1.3rem; margin-bottom: 5px;">Haruto Sato</h3>
+                            <span style="color: var(--primary-gold); font-size: 0.85rem; text-transform: uppercase; font-weight: 600; display: block; margin-bottom: 15px;">Master Sushi Director</span>
+                            <p style="color: var(--text-muted); font-size: 0.9rem;">Trained in Tokyo Ginza, Chef Haruto leads our raw fish slicing tables and oversees Eastern cuisines.</p>
+                        </div>
+                    </article>
+
+                    <!-- Chef 3 -->
+                    <article class="glass-card hover-lift reveal" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+                        <div class="hover-zoom" style="aspect-ratio: 0.85;">
+                            <img src="https://images.unsplash.com/photo-1607887909303-064ac266b318?auto=format&fit=crop&w=400&q=80" alt="Pastry Chef Chef Isabella Russo" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div style="padding: 25px; text-align: center;">
+                            <h3 style="font-family: var(--ff-heading); font-size: 1.3rem; margin-bottom: 5px;">Isabella Russo</h3>
+                            <span style="color: var(--primary-gold); font-size: 0.85rem; text-transform: uppercase; font-weight: 600; display: block; margin-bottom: 15px;">Head Pastry Chef</span>
+                            <p style="color: var(--text-muted); font-size: 0.9rem;">Chef Isabella converts sugar, almond flours, and fresh dairy into fine dessert structures and gold leaf treats.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer-section" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Info -->
+                <div class="footer-info">
+                    <div class="logo">
+                        <a href="index.html">
+                            <i class="fa-solid fa-hotel text-gold" style="color: var(--primary-gold)"></i>
+                            Global<span>Spice</span>
+                        </a>
+                    </div>
+                    <p>Offering world-class, premium multi-cuisine fine dining experiences. Savor authentic culinary arts in our gold glass lounge.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="social-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <!-- Links -->
+                <div>
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="menu.html">Explore Menu</a></li>
+                        <li><a href="gallery.html">Visual Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="reservation.html">Book Table</a></li>
+                    </ul>
+                </div>
+                <!-- Open Hours -->
+                <div class="footer-hours">
+                    <h3 class="footer-title">Opening Hours</h3>
+                    <p><strong>Monday - Friday:</strong><br>11:00 AM - 11:00 PM</p>
+                    <p><strong>Saturday - Sunday:</strong><br>10:00 AM - Midnight</p>
+                    <p><strong>Dinner Service Only:</strong><br>Daily: 6:00 PM onwards</p>
+                </div>
+                <!-- Newsletter -->
+                <div class="footer-newsletter">
+                    <h3 class="footer-title">Newsletter</h3>
+                    <p>Subscribe for exclusive recipes, dining discounts, and VIP event alerts.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email Address" aria-label="Email address for newsletter subscription" required>
+                        <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Footer Instagram Preview Grid -->
+            <div style="margin-bottom: 40px;">
+                <h4 style="font-family: var(--ff-heading); color: var(--primary-gold); margin-bottom: 20px; font-size: 1.1rem; text-align: center;">Follow Our Culinary Art @GlobalSpice</h4>
+                <div class="footer-insta-grid">
+                    <div class="footer-insta-item"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=300&q=80" alt="Instagram Post 1"></div>
+                    <div class="footer-insta-item"><img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=300&q=80" alt="Instagram Post 2"></div>
+                    <div class="footer-insta-item"><img src="https://images.unsplash.com/photo-1546549032-9571cd6b27df?auto=format&fit=crop&w=300&q=80" alt="Instagram Post 3"></div>
+                    <div class="footer-insta-item"><img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=300&q=80" alt="Instagram Post 4"></div>
+                    <div class="footer-insta-item"><img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=300&q=80" alt="Instagram Post 5"></div>
+                    <div class="footer-insta-item"><img src="https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&w=300&q=80" alt="Instagram Post 6"></div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 Global Spice Restaurant. All Rights Reserved.</p>
+                <div class="footer-policy-links">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Widgets -->
+    <div class="floating-widgets">
+        <div id="reservation-countdown-container" class="glass-card hover-lift" style="display: none; padding: 15px 20px; font-size: 0.85rem; border-color: var(--primary-gold); margin-bottom: 10px; width: 280px; box-shadow: var(--glass-shadow); position: absolute; bottom: 210px; right: 0;">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+                <span style="font-weight:600; color:var(--primary-gold);"><i class="fa-solid fa-bell"></i> Table Reservation</span>
+                <span id="countdown-ref-code" style="font-size:0.75rem; color:var(--text-muted);">#GS-000</span>
+            </div>
+            <p style="font-size:0.8rem; color:var(--text-muted); margin-bottom: 5px;">Time Remaining:</p>
+            <div id="reservation-countdown" style="font-size: 1.1rem; font-weight:700; color:var(--primary-gold);">Calculating...</div>
+        </div>
+
+        <a href="https://wa.me/1234567890" target="_blank" class="float-btn float-whatsapp" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="reservation.html" class="float-btn float-reservation" aria-label="Quick Book Table"><i class="fa-solid fa-utensils"></i></a>
+        <a href="#" class="float-btn float-back-to-top" aria-label="Scroll back to top"><i class="fa-solid fa-arrow-up"></i></a>
+    </div>
+
+    <!-- Javascript Sources -->
+    <script src="js/menu-data.js"></script>
+    <script src="js/validation.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+/* ==========================================================================
+   Global Spice Restaurant - Responsive Stylesheet
+   ========================================================================== */
+
+/* Turn off Custom Cursor on Touch Devices */
+@media (hover: none) and (pointer: coarse) {
+    body {
+        cursor: auto;
+    }
+    .custom-cursor,
+    .custom-cursor-outline {
+        display: none;
+    }
+}
+
+/* Large Devices (Desktops, 1200px and down) */
+@media screen and (max-width: 1200px) {
+    .container {
+        width: 92%;
+    }
+    .footer-grid {
+        grid-template-columns: 1.5fr 1fr 1.5fr;
+        gap: 30px;
+    }
+    .footer-grid > *:last-child {
+        grid-column: span 3;
+    }
+}
+
+/* Medium Devices (Tablets, 992px and down) */
+@media screen and (max-width: 992px) {
+    html {
+        font-size: 15px;
+    }
+    
+    .section-title {
+        font-size: 2.4rem;
+    }
+    
+    /* Header & Mobile Burger Navigation */
+    .burger-menu {
+        display: flex;
+    }
+    
+    .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 300px;
+        height: 100vh;
+        background: rgba(15, 23, 42, 0.98);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border-left: 1px solid var(--border-glass);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 35px;
+        transition: right 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+        z-index: 999;
+    }
+    
+    .nav-menu.active {
+        right: 0;
+    }
+    
+    .nav-link {
+        font-size: 1.2rem;
+    }
+    
+    .burger-menu.active .burger-bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    
+    .burger-menu.active .burger-bar:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .burger-menu.active .burger-bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+    
+    /* Footer */
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    .footer-grid > *:last-child {
+        grid-column: span 2;
+    }
+    
+    /* Cookie consent banner */
+    #cookie-banner {
+        left: 20px;
+        right: 20px;
+        width: calc(100% - 40px);
+    }
+    
+    /* Favorites Drawer */
+    #fav-drawer {
+        width: 100%;
+        right: -100%;
+    }
+}
+
+/* Small Devices (Tablets/Phones, 768px and down) */
+@media screen and (max-width: 768px) {
+    .section-padding {
+        padding: 70px 0;
+    }
+    
+    .inner-banner {
+        padding: 120px 0 60px;
+    }
+    
+    .inner-banner h1 {
+        font-size: 2.8rem;
+    }
+    
+    /* Footer */
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+    .footer-grid > * {
+        grid-column: span 1 !important;
+    }
+    
+    .footer-bottom {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    
+    /* Sticky header button sizing */
+    .nav-actions .btn-premium {
+        display: none; /* Hide primary reservation button on small mobile header, custom floating widget remains visible */
+    }
+}
+
+/* Extra Small Devices (Phones, 576px and down) */
+@media screen and (max-width: 576px) {
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .floating-widgets {
+        bottom: 20px;
+        right: 20px;
+        gap: 10px;
+    }
+    
+    .float-btn {
+        width: 44px;
+        height: 44px;
+        font-size: 1.1rem;
+    }
+}

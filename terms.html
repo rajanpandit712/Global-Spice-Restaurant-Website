@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms & Conditions | Global Spice Restaurant</title>
+    <meta name="description" content="Read our reservation terms, dining dress code requirements, group event specifications, and general boutique restaurant policies.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://img.icons8.com/color/48/restaurant.png">
+
+    <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader" role="status" aria-label="Loading page contents">
+        <div class="loader-spinner"></div>
+        <div class="loader-text">GLOBAL SPICE</div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" aria-hidden="true"></div>
+    <div class="custom-cursor-outline" aria-hidden="true"></div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Sticky Header Navigation -->
+    <header class="header-nav" role="banner">
+        <nav class="nav-container" aria-label="Main Navigation">
+            <div class="logo">
+                <a href="index.html" aria-label="Global Spice Restaurant Home">
+                    <i class="fa-solid fa-hotel text-gold" style="color: var(--primary-gold)"></i>
+                    Global<span>Spice</span>
+                </a>
+            </div>
+            
+            <ul class="nav-menu" role="menu">
+                <li role="none"><a href="index.html" class="nav-link" role="menuitem">Home</a></li>
+                <li role="none"><a href="about.html" class="nav-link" role="menuitem">About</a></li>
+                <li role="none"><a href="menu.html" class="nav-link" role="menuitem">Menu</a></li>
+                <li role="none"><a href="gallery.html" class="nav-link" role="menuitem">Gallery</a></li>
+                <li role="none"><a href="contact.html" class="nav-link" role="menuitem">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#" id="fav-toggle-btn" class="social-icon" aria-label="View favorite items" style="position: relative;">
+                    <i class="fa-regular fa-heart"></i>
+                    <span id="fav-count-badge" style="position: absolute; top: -5px; right: -5px; background: var(--secondary-orange); color: white; border-radius: 50%; width: 18px; height: 18px; font-size: 0.7rem; display: none; justify-content: center; align-items: center; font-weight: bold;">0</span>
+                </a>
+                <a href="reservation.html" class="btn-premium btn-gold btn-ripple" aria-label="Book a table">Book Table</a>
+                <div class="burger-menu" aria-label="Toggle navigation menu" role="button" aria-expanded="false">
+                    <span class="burger-bar"></span>
+                    <span class="burger-bar"></span>
+                    <span class="burger-bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Favorites Floating Drawer -->
+    <aside id="fav-drawer" aria-labelledby="fav-drawer-title" aria-hidden="true" role="complementary">
+        <div class="fav-header">
+            <h3 id="fav-drawer-title">Saved Favorites</h3>
+            <i class="fa-solid fa-xmark fav-close" id="fav-close-btn" role="button" aria-label="Close favorites list"></i>
+        </div>
+        <div class="fav-items-container">
+            <!-- Rendered Dynamically in script.js -->
+        </div>
+        <div style="margin-top: auto; padding-top: 20px; border-top: 1px solid var(--border-glass)">
+            <a href="menu.html" class="btn-premium btn-gold" style="width: 100%; text-align: center;">View Full Menu</a>
+        </div>
+    </aside>
+
+    <main id="main-content" role="main">
+        <!-- Inner Banner -->
+        <section class="inner-banner" style="background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.98)), url('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;">
+            <div class="container">
+                <h1 class="animate-slide-down">Terms & Conditions</h1>
+                <p class="animate-fade">BOUTIQUE DINING RULES & SPECIFICATIONS</p>
+            </div>
+        </section>
+
+        <!-- Content -->
+        <section class="section-padding">
+            <div class="container" style="max-width: 800px;">
+                <div class="glass-card reveal" style="line-height: 1.8;">
+                    <h2 style="font-family: var(--ff-heading); color: var(--primary-gold); margin-bottom: 20px;">1. Reservation Commitments</h2>
+                    <p style="color: var(--text-muted); margin-bottom: 25px;">All table requests are subject to confirmation messages. We hold a strict 15 minutes grace timeline. Late arrivals without phone confirmations will result in system releases to walk-in waiting lines.</p>
+                    
+                    <h2 style="font-family: var(--ff-heading); color: var(--primary-gold); margin-bottom: 20px;">2. Dress Guidelines</h2>
+                    <p style="color: var(--text-muted); margin-bottom: 25px;">To match the aesthetic standards of our gold glass lounge, guests are expected to dress in Smart Casual style. Slippers, beach shorts, and standard gym uniforms are not permitted inside the main hall.</p>
+
+                    <h2 style="font-family: var(--ff-heading); color: var(--primary-gold); margin-bottom: 20px;">3. Private Functions & Buyouts</h2>
+                    <p style="color: var(--text-muted); margin-bottom: 25px;">Banquets, corporate boards, or buyout reservations holding more than 12 guests require custom down payments. Cancellations for large banquets must be submitted 5 working days before schedules to secure full refunds.</p>
+
+                    <h2 style="font-family: var(--ff-heading); color: var(--primary-gold); margin-bottom: 20px;">4. Liability Restrictions</h2>
+                    <p style="color: var(--text-muted);">Global Spice Restaurant holds no responsibility for lost personal properties or valuable devices left unattended in our common lounges or parking zones.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer-section" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Info -->
+                <div class="footer-info">
+                    <div class="logo">
+                        <a href="index.html">
+                            <i class="fa-solid fa-hotel text-gold" style="color: var(--primary-gold)"></i>
+                            Global<span>Spice</span>
+                        </a>
+                    </div>
+                    <p>Offering world-class, premium multi-cuisine fine dining experiences. Savor authentic culinary arts in our gold glass lounge.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="social-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <!-- Links -->
+                <div>
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="menu.html">Explore Menu</a></li>
+                        <li><a href="gallery.html">Visual Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="reservation.html">Book Table</a></li>
+                    </ul>
+                </div>
+                <!-- Open Hours -->
+                <div class="footer-hours">
+                    <h3 class="footer-title">Opening Hours</h3>
+                    <p><strong>Monday - Friday:</strong><br>11:00 AM - 11:00 PM</p>
+                    <p><strong>Saturday - Sunday:</strong><br>10:00 AM - Midnight</p>
+                    <p><strong>Dinner Service Only:</strong><br>Daily: 6:00 PM onwards</p>
+                </div>
+                <!-- Newsletter -->
+                <div class="footer-newsletter">
+                    <h3 class="footer-title">Newsletter</h3>
+                    <p>Subscribe for exclusive recipes, dining discounts, and VIP event alerts.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email Address" aria-label="Email address for newsletter subscription" required>
+                        <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Footer Instagram Preview Grid -->
+            <div style="margin-bottom: 40px;">
+                <h4 style="font-family: var(--ff-heading); color: var(--primary-gold); margin-bottom: 20px; font-size: 1.1rem; text-align: center;">Follow Our Culinary Art @GlobalSpice</h4>
+                <div class="footer-insta-grid">
+                    <div class="footer-insta-item"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=300&q=80" alt="Instagram Post 1"></div>
+                    <div class="footer-insta-item"><img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=300&q=80" alt="Instagram Post 2"></div>
+                    <div class="footer-insta-item"><img src="https://images.unsplash.com/photo-1546549032-9571cd6b27df?auto=format&fit=crop&w=300&q=80" alt="Instagram Post 3"></div>
+                    <div class="footer-insta-item"><img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=300&q=80" alt="Instagram Post 4"></div>
+                    <div class="footer-insta-item"><img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=300&q=80" alt="Instagram Post 5"></div>
+                    <div class="footer-insta-item"><img src="https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&w=300&q=80" alt="Instagram Post 6"></div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 Global Spice Restaurant. All Rights Reserved.</p>
+                <div class="footer-policy-links">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Widgets -->
+    <div class="floating-widgets">
+        <div id="reservation-countdown-container" class="glass-card hover-lift" style="display: none; padding: 15px 20px; font-size: 0.85rem; border-color: var(--primary-gold); margin-bottom: 10px; width: 280px; box-shadow: var(--glass-shadow); position: absolute; bottom: 210px; right: 0;">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+                <span style="font-weight:600; color:var(--primary-gold);"><i class="fa-solid fa-bell"></i> Table Reservation</span>
+                <span id="countdown-ref-code" style="font-size:0.75rem; color:var(--text-muted);">#GS-000</span>
+            </div>
+            <p style="font-size:0.8rem; color:var(--text-muted); margin-bottom: 5px;">Time Remaining:</p>
+            <div id="reservation-countdown" style="font-size: 1.1rem; font-weight:700; color:var(--primary-gold);">Calculating...</div>
+        </div>
+
+        <a href="https://wa.me/1234567890" target="_blank" class="float-btn float-whatsapp" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="reservation.html" class="float-btn float-reservation" aria-label="Quick Book Table"><i class="fa-solid fa-utensils"></i></a>
+        <a href="#" class="float-btn float-back-to-top" aria-label="Scroll back to top"><i class="fa-solid fa-arrow-up"></i></a>
+    </div>
+
+    <!-- Javascript Sources -->
+    <script src="js/menu-data.js"></script>
+    <script src="js/validation.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
